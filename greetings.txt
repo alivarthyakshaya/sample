@@ -1,2 +1,2 @@
 Hello world!
-Welcometo branch A
+Welcome to branch A
